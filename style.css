@@ -1,0 +1,101 @@
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  text-align: center;
+  background-color: #e8b23f;   
+  margin: 0;
+  padding: 0;
+  padding-top: 80px;
+  color: #333;
+}
+
+.text-logo {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #000;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.25);
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 50px;
+}
+
+.upload-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.upload-box {
+  width: 300px;
+  padding: 25px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.upload-box h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+button {
+  margin-top: 10px;
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #444;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:disabled {
+  background-color: #b8b8b8;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #000;
+  transform: scale(1.03);
+}
+
+#status {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+}
+
+.section-title {
+  margin-top: 40px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+}
+
+.checkbox-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 15px;
+}
+
+.checkbox-container label {
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

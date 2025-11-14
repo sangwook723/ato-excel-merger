@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>ATO Entertainment Excel Merger</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🔥 왼쪽 상단 텍스트 로고 -->
+  <div class="text-logo">ATO Entertainment</div>
+
+  <h1>ATO Entertainment Excel Merger</h1>
+
+  <div class="upload-container">
+    <div class="upload-box">
+      <h2>엑셀 A 업로드</h2>
+      <input type="file" id="fileA" accept=".xlsx,.xls,.csv" />
+    </div>
+
+    <div class="upload-box">
+      <h2>엑셀 B 업로드</h2>
+      <input type="file" id="fileB" accept=".xlsx,.xls,.csv" />
+    </div>
+  </div>
+
+  <!-- 병합 버튼 -->
+  <button id="mergeButton" disabled>엑셀 병합해서 C 만들기</button>
+  <div id="status"></div>
+
+  <!-- 🔥 초과 기준 분류 메뉴 -->
+  <div class="section-title">실지급액 초과 회사 분류하기</div>
+
+  <div class="checkbox-container">
+    <label><input type="checkbox" id="check1"> 초과한 회사 제외하기</label>
+    <label><input type="checkbox" id="check2"> 초과한 회사만 모아서 정리하기</label>
+  </div>
+
+  <!-- 실행 버튼 -->
+  <button id="runButton">실행</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
